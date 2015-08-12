@@ -2,7 +2,7 @@ Welcome to the BugGuardian wiki!
 
 ## Index:
 * Getting Started
-* [Configuration settings](Configuration)
+* [[Configuration settings]]
 * How to integrate: 
     * Console applications
     * Asp.net applications (Webforms and MVC)
