@@ -6,5 +6,5 @@ Welcome to the BugGuardian wiki!
 * How to integrate (Automatic unhandled exception handling): 
     * [[Console applications]]
     * [Asp.net applications (Webforms and MVC)](aspnet)
-    * Windows 8.1 / Windows Phone 8.1 / Universal App 8.1
+    * [Windows 8.1 / Windows Phone 8.1 / Universal App 8.1] (w8-wp8)
 * [[Manual exception handling]]
