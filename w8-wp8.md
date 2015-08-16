@@ -1,0 +1,26 @@
+# Windows 8.1, Windows Phone 8.1 and Universal Apps
+
+To add automatic bugs interception on any Unhandled Exception on W8, WP8 and UAP, you need to register a new *UnhandledExceptionEventHandler*. 
+
+You can do it in the very beginning of the App class ctor. 
+
+```
+public App()
+{
+    this.InitializeComponent();
+    this.UnhandledException += BugGuardianExceptionTrapper;
+    this.Suspending += this.OnSuspending;
+    
+    [...]
+    //Your code here
+    [....]
+}
+
+private void BugGuardianExceptionTrapper(object sender, UnhandledExceptionEventArgs e)
+{
+    using (var creator = new DBTek.BugGuardian.Creator())
+    {
+        creator.AddBug(e.Exception);
+    }
+}
+```
