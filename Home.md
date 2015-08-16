@@ -7,4 +7,4 @@ Welcome to the BugGuardian wiki!
     * [[Console applications]]
     * [Asp.net applications (Webforms and MVC)](aspnet)
     * Windows 8.1 / Windows Phone 8.1 / Universal App 8.1
-* [Manual unhandled exception handling](manual handling)
+* [Manual exception handling](manual handling)
