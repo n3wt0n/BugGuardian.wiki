@@ -42,5 +42,17 @@ There is also a second overload where you can specify a team project collection 
 DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("http://MY_TFS_SERVER:8080/Tfs", "MY_USERNAME", "MY_PASSWORD", "MY_COLLECTION", "MY_PROJECT");
 ```
 
-
 It's better to place it in the very beginning of your application execution or, if you plan to call the library in a manual manner, just before to call it.
+
+###Parameters###
+In both cases, these are the parameters format and meaning.
+
+*Url*: url for the Visual Studio Online account (https://yourname.visualstudio.com) or for your on-premises Team Foundation Server host (http(s)://yourhostname:port/tfs, default port is 8080)
+
+*Username*: to use with VSO, you need to enable the Alternate Credentials and put here the username, for TFS just use a "normal" username. In both cases, the user must have the permission to create work items on the project you want to interact with
+
+*Password*: the password for the user you want to use
+
+*Collection*: optional value. Is the name of the Team Project Collection which contains the Team Project you want to have the bugs created in. Default value is "DefaultCollection"
+
+*Project*: the name of the Team Project in which you want to create the bugs
