@@ -6,6 +6,7 @@ It automates the process of handling unhandled exceptions allowing to report the
 
 ###Bug fields
 The Bug work iteam on VSO and TFS has several fields. BugGuardian uses the followings:
+
 *Title*: used for the exception type and its source
 
 *Tags*: every bug opened by BugGuardian is marked with a "BugGuardian" tag
