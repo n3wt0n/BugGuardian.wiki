@@ -4,7 +4,7 @@ The library supports both Web Forms and MVC applications.
 
 If you want to add automatic bugs interception on any Unhandled Exception, can follow 2 different ways:
 + use the *Application_Error* on Global.asax
-+ use a filer
++ use an Exception Filer
 
 ## Global.asax
 This approach works for both new Asp.net application (Web Forms and MVC) and legacy web applications.
@@ -21,5 +21,33 @@ void Application_Error(Object sender, EventArgs e)
 }
 ```
 
-## Filter
-If you don't need to manager a legacy application, you can use a filter.
+## Exception Filter
+If you don't need to manager a legacy application, you can use an Exception Filter.
+
+You need to implement a class that implement the *IExceptionFilter* interface, something like this:
+```
+public class BugGuardianFilter : IExceptionFilter
+{
+    public bool AllowMultiple
+        => true;
+
+    public Task ExecuteExceptionFilterAsync(HttpActionExecutedContext actionExecutedContext, CancellationToken cancellationToken)
+    {
+        using (var creator = new DBTek.BugGuardian.Creator())
+        {
+            return creator.AddBugAsync(actionExecutedContext.Exception);
+        }
+    }
+}
+```
+
+Then, just register it as filter in the *Application_Start* method of *Global.asax*
+```
+void Application_Start(object sender, EventArgs e)
+{
+    GlobalConfiguration.Configuration.Filters.Add(new Filters.BugGuardianFilter());
+    [...]
+    //your code here
+    [...]
+}
+```
