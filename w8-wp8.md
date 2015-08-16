@@ -2,7 +2,7 @@
 
 To add automatic bugs interception on any Unhandled Exception on W8, WP8 and UAP, you need to register a new *UnhandledExceptionEventHandler*. 
 
-You can do it in the very beginning of the App class ctor. 
+You can do it in the very beginning of the *App* class ctor. 
 
 ```
 public App()
