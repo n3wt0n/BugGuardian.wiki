@@ -31,8 +31,16 @@ Then, add this block anywhere in the config file:
 ```
 
 ### By Code
-To do it by code, you can call the Configuration Factory and assign all the values:
+Assign configuration setting by code is useful in all the applications where you can't easily change the config file while they are doployed (like Windows Apps and Windows Phone Apps).
+
+To do it by code, you can call the static Configuration Factory and assign all the values:
 ```
 DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("http://MY_TFS_SERVER:8080/Tfs", "MY_USERNAME", "MY_PASSWORD", "MY_PROJECT");
 ```
+There is also another version where you can specify a team project collection name (default: DefaultCollection):
+```
+DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("http://MY_TFS_SERVER:8080/Tfs", "MY_USERNAME", "MY_PASSWORD", "MY_COLLECTION", "MY_PROJECT");
+```
+
+
 It's better to place it in the very beginning of your application execution or, if you plan to call the library in a manual manner, just before to call it.
