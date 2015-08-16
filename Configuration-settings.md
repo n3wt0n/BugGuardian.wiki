@@ -37,7 +37,7 @@ To do it by code, you can call the static Configuration Factory and assign all t
 ```
 DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("http://MY_TFS_SERVER:8080/Tfs", "MY_USERNAME", "MY_PASSWORD", "MY_PROJECT");
 ```
-There is also another version where you can specify a team project collection name (default: DefaultCollection):
+There is also a second overload where you can specify a team project collection name (default: DefaultCollection):
 ```
 DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("http://MY_TFS_SERVER:8080/Tfs", "MY_USERNAME", "MY_PASSWORD", "MY_COLLECTION", "MY_PROJECT");
 ```
