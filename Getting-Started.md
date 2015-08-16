@@ -6,7 +6,10 @@ It automates the process of handling unhandled exceptions allowing to report the
 
 ###Bug fields
 The Bug work iteam on VSO and TFS has several fields. BugGuardian uses the followings:
-*Title*: used for the exception type and its source.
+*Title*: used for the exception type and its source
+
 *Tags*: every bug opened by BugGuardian is marked with a "BugGuardian" tag
+
 *Repro steps*: used for the Stack Trace(s)
+
 *System info*: used to put some info about the app hosting platform (the available info depend on the type of application monitored)
