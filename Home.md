@@ -1,7 +1,7 @@
 Welcome to the BugGuardian wiki!
 
 ## Index:
-* Getting Started
+* [[Getting Started]]
 * [[Configuration settings]]
 * How to integrate (Automatic unhandled exception handling): 
     * [[Console applications]]
