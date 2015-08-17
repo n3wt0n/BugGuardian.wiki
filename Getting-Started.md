@@ -23,3 +23,8 @@ You can use one or the other based on your need, but note that also the sync ver
 ###VSO vs TFS
 If you want to target a Team Foundation Server team project, you don't have to do special things. 
 If you instead are targeting a Visual Studio Online hosted team project, remember to enable the **Alternate Credentials** and to use that username/password combination in your configuration settings.
+
+###IoC and Dependency Injection
+While all the examples in this wiki use the "normal" approach, you can of course use your favorite IoC container and dependency injection techniques.
+
+To do that, just use the ICreator interface provided by the BugGuardian library.
