@@ -27,4 +27,4 @@ If you instead are targeting a Visual Studio Online hosted team project, remembe
 ###IoC and Dependency Injection
 While all the examples in this wiki use the "normal" approach, you can of course use your favorite IoC container and dependency injection techniques.
 
-To do that, just use the ICreator interface provided by the BugGuardian library.
+To do that, just use the *ICreator* interface provided by the BugGuardian library.
