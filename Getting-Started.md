@@ -18,7 +18,7 @@ The Bug work iteam on VSO and TFS has several fields. BugGuardian uses the follo
 ###Sync vs Async
 The *Creator* class is the entry point of the library. It offers two different versions of the *AddBug* method, one is sync and the other is async (called *AddBugAsync*).
 
-You can use one or the other based on your need, but note that also the sync version is actually "internally async", so it should not impact on your app performances nor blocks your UI.
+You can use one or the other based on your need, but note that also the sync version can impact on your app performances or blocks your UI. (As any slow synchronous call does...)
 
 ###VSO vs TFS
 If you want to target a Team Foundation Server team project, you don't have to do special things. 
