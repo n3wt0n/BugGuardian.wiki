@@ -1,6 +1,6 @@
 # Getting Started
 
-**BugGuardian** is a library written in C#, using the Shared Project format.
+**BugGuardian** is a library written in C#, using the Shared Project format, and it supports any application using .Net Framework 4.5 and above.
 
 It automates the process of handling unhandled exceptions allowing to report them to Team Project hosted on Visual Studio Online (*VSO*) or Team Foundation Server (*TFS*).
 
