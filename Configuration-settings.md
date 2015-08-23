@@ -26,6 +26,8 @@ Then, add this block anywhere in the config file:
         <!-- Optional: team collection name -->
         <add key="CollectionName" value="DefaultCollection" />
         <add key="ProjectName" value="PROJECT_NAME" />
+        <!-- Optional -->
+        <add key="AvoidMultipleReport" value="true" />
     </BugGuardianSettings>
 </BugGuardianConfiguration>
 ```
@@ -56,3 +58,5 @@ In both cases, these are the parameters format and meaning.
 *Collection*: optional value. Is the name of the Team Project Collection which contains the Team Project you want to have the bugs created in. Default value is "DefaultCollection"
 
 *Project*: the name of the Team Project in which you want to create the bugs
+
+*AvoidMultipleReport*: optional. When set to true, if the same exception is thrown multiple times it will be reported only once to VSO/TFS and a counter will increased (in the Bug title and in its history). When set to false, if the same exception is thrown more than once it will be reported every time as a new bug. Default value is true.
