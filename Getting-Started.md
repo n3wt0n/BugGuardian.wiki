@@ -15,7 +15,7 @@ The Bug work iteam on VSTS and TFS has several fields. BugGuardian uses the foll
 
 *System info*: used to save some info about the app hosting platform (the available info depend on the type of application monitored)
 
-*Found in*: used to save the MD5 has of the exception (_for internal use, not visible_)
+*Found in*: used to save the MD5 has of the exception (_for internal use_)
 
 ###Task fields
 The Bug work iteam on VSTS and TFS has several fields. BugGuardian uses the followings:
