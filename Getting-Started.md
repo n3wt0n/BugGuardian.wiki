@@ -13,9 +13,9 @@ The Bug work iteam on VSTS and TFS has several fields. BugGuardian uses the foll
 
 *Repro steps*: used for the Stack Trace(s)
 
-*System info*: used to put some info about the app hosting platform (the available info depend on the type of application monitored)
+*System info*: used to save some info about the app hosting platform (the available info depend on the type of application monitored)
 
-*Found in*: used to save the MD5 has of the exception (_for internal use_)
+*Found in*: used to save the MD5 has of the exception (_for internal use, not visible_)
 
 ###Task fields
 The Bug work iteam on VSTS and TFS has several fields. BugGuardian uses the followings:
@@ -24,11 +24,9 @@ The Bug work iteam on VSTS and TFS has several fields. BugGuardian uses the foll
 
 *Tags*: every bug opened by BugGuardian is marked with a "BugGuardian" tag
 
-*Description*: used for the Stack Trace(s)
+*Description*: used for the Stack Trace(s) and to save some info about the app hosting platform (the available info depend on the type of application monitored)
 
-*System info*: used to put some info about the app hosting platform (the available info depend on the type of application monitored)
-
-*Found in*: used to save the MD5 has of the exception (_for internal use_)
+*Found in*: used to save the MD5 has of the exception (_for internal use, not visible_)
 
 ###Sync vs Async
 The *Creator* class is the entry point of the library. 
