@@ -2,7 +2,11 @@
 
 The library supports both Web Forms and MVC applications.
 
-If you want to add automatic bugs interception on any Unhandled Exception, can follow 2 different ways:
+There are 2 **official** projects supporting both WebApp types:
++ <BugGuardian.MVC> for Asp.net MVC
++ <BugGuardian.WebForms> for Asp.net WebForms
+
+If you want to manually add automatic bugs interception on any Unhandled Exception, can follow 2 different ways:
 + use the *Application_Error* on Global.asax
 + use an Exception Filer
 
