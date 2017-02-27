@@ -4,7 +4,7 @@ In any case and with every kind of application, you can always use BugGuardian t
 
 The easiest way is to use it in the catch part of a try/catch block
 
-```
+```CSharp
 try
 {
     //your code here
