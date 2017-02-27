@@ -17,10 +17,11 @@ Just add this snippet to you Global.asax file and let it work. It intercepts all
 ```
 void Application_Error(Object sender, EventArgs e)
 {
+    DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("https://MY_ACCOUNT.visualstudio.com", "MY_USERNAME", "MY_PASSWORD", "MY_PROJECT");
     Exception ex = Server.GetLastError();
-    using (var creator = new DBTek.BugGuardian.Creator())
+    using (var manager = new DBTek.BugGuardian.BugGuardianManager())
     {
-        creator.AddBug(ex);
+        manager.AddBug(ex);
     }
 }
 ```
@@ -37,9 +38,9 @@ public class BugGuardianFilter : IExceptionFilter
 
     public Task ExecuteExceptionFilterAsync(HttpActionExecutedContext actionExecutedContext, CancellationToken cancellationToken)
     {
-        using (var creator = new DBTek.BugGuardian.Creator())
+        using (var manager = new DBTek.BugGuardian.BugGuardianManager())
         {
-            return creator.AddBugAsync(actionExecutedContext.Exception);
+            return manager.AddBugAsync(actionExecutedContext.Exception);
         }
     }
 }
@@ -49,6 +50,7 @@ Then, just register it as filter in the *Application_Start* method of *Global.as
 ```
 void Application_Start(object sender, EventArgs e)
 {
+    DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("http://MY_TFS_SERVER:8080/Tfs", "MY_USERNAME", "MY_PASSWORD", "MY_PROJECT");
     GlobalConfiguration.Configuration.Filters.Add(new Filters.BugGuardianFilter());
     [...]
     //your code here
