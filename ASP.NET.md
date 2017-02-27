@@ -1,4 +1,4 @@
-# Asp.Net applications
+# ASP.NET applications
 
 The library supports both Web Forms and MVC applications.
 
