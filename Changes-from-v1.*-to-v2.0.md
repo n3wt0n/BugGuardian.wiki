@@ -10,7 +10,7 @@ Converting the library to NetStandard 1.1, and making it even more portable, we 
 In our journey to support new platforms, we standardized the configuration settings approach.  
 Previously, if you were using BugGuardian in Web, Console, or WinForm applications, you can save your configuration in the web.config / App.config files.  
 BugGuardian 2.0 doesn't support anymore this approach; it requires that the configuration is set-up excplicity.  
-Take a look at the [[Configuration]] section for more details.
+Take a look at the [[Configuration settings]] section for more details.
 
 **.Net Framework Versions**  
 We had to make a choice whether to continue having multiple libraries for different platforms or moving to support NetStandard. We eventually came up with the second option, so now the library targets NetStandard 1.1.  
