@@ -1,6 +1,6 @@
 # Getting Started
 
-**BugGuardian** is a library written in C#, using the Shared Project format, and it supports any application using .Net Framework 4 and above as well ass UWP apps (Windows 10) and .Net Core.
+**BugGuardian** is a library written in C#, targeting NetStandard 1.1, and it supports any application using .Net Framework 4.5 and above as well ass UWP apps (Windows 10) and .Net Core.
 
 It automates the process of handling unhandled exceptions allowing to report them as Bug or Task work item to Team Project hosted on Visual Studio Team Services (*VSTS*) or Team Foundation Server 2015+ (*TFS*).
 
@@ -29,13 +29,13 @@ The Bug work iteam on VSTS and TFS has several fields. BugGuardian uses the foll
 *Found in*: used to save the MD5 has of the exception (_for internal use, not visible_)
 
 ###Sync vs Async
-The *Creator* class is the entry point of the library. 
+The *BugGuardianManager* class is the entry point of the library. 
 It offers two different versions of the *AddBug* and *AddTask* methods, one is sync and the other is async (called *AddBugAsync* and *AddTaskAsync*).
 
 You can use one or the other based on your need, but note that also the sync version can impact on your app performances or blocks your UI. (As any slow synchronous call does...)
 
 ###VSTS vs TFS
-If you want to target a Team Foundation Server 2015 team project, you don't have to do special things. 
+If you want to target a Team Foundation Server 2015+ team project, you don't have to do special things. 
 If you instead are targeting a Visual Studio Team Services hosted team project, remember to enable the **Alternate Credentials** and to use that username/password combination in your configuration settings.
 
 BugGuardian doesn't support TFS versions before the 2015 because it uses the REST APIs and they are not available in the previous versions of TFS. 
@@ -43,4 +43,4 @@ BugGuardian doesn't support TFS versions before the 2015 because it uses the RES
 ###IoC and Dependency Injection
 While all the examples in this wiki use the "normal" approach, you can of course use your favorite IoC container and dependency injection techniques.
 
-To do that, just use the *ICreator* interface provided by the BugGuardian library.
+To do that, just use the *IBugGuardianManager* interface provided by the BugGuardian library.
