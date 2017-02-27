@@ -4,7 +4,7 @@ To add automatic bugs interception on any Unhandled Exception on W8, WP8, UAP an
 
 You can do it in the very beginning of the *App* class ctor. 
 
-```
+```CSharp
 public App()
 {
     this.InitializeComponent();
