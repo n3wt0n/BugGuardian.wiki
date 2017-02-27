@@ -2,7 +2,7 @@
 
 **BugGuardian** is a library written in C#, using the Shared Project format, and it supports any application using .Net Framework 4 and above as well ass UWP apps (Windows 10) and .Net Core.
 
-It automates the process of handling unhandled exceptions allowing to report them as Bug or Task work item to Team Project hosted on Visual Studio Team Services (*VSTS*) or Team Foundation Server 2015 (*TFS*).
+It automates the process of handling unhandled exceptions allowing to report them as Bug or Task work item to Team Project hosted on Visual Studio Team Services (*VSTS*) or Team Foundation Server 2015+ (*TFS*).
 
 ###Bug fields
 The Bug work iteam on VSTS and TFS has several fields. BugGuardian uses the followings:
