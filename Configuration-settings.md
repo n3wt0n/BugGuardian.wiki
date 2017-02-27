@@ -1,39 +1,6 @@
 # Configuration Settings
 
-You have two ways to configure the settings needed by BugGuardian:
-+ include the custom config block in the configuration file of the hosting application
-+ assign them in the code
-
-### By Configuration file
-To assign the settings using the configuration file, just edit the Web.config or the App.config file.
-
-Add this line in the _configSections_ section:
-```
-<configSections>
-    [...]
-    <section name="BugGuardianConfiguration" type="DBTek.BugGuardian.Config.BugGuardianConfiguration, DBTek.BugGuardian.Standard" restartOnExternalChanges="false" requirePermission="false" />
-    [...]
-</configSections>
-```
-
-Then, add this block anywhere in the config file:
-```
-<BugGuardianConfiguration>
-    <BugGuardianSettings>
-        <add key="Url" value="https://XXXXX.visualstudio.com" />
-        <add key="Username" value="USER_NAME" />
-        <add key="Password" value="PASSWORD" />
-        <!-- Optional: team collection name -->
-        <add key="CollectionName" value="DefaultCollection" />
-        <add key="ProjectName" value="PROJECT_NAME" />
-        <!-- Optional -->
-        <add key="AvoidMultipleReport" value="true" />
-    </BugGuardianSettings>
-</BugGuardianConfiguration>
-```
-
-### By Code
-Assign configuration setting by code is useful in all the applications where you can't easily change the config file while they are doployed (like Windows Apps and Windows Phone Apps).
+To configure the settings needed by the BugGuardian library, you have to assign them in the code
 
 To do it by code, you can call the static Configuration Factory and assign all the values:
 ```
@@ -47,7 +14,7 @@ DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("http://MY_TFS
 It's better to place it in the very beginning of your application execution or, if you plan to call the library in a manual manner, just before to call it.
 
 ###Parameters###
-In both cases, these are the parameters format and meaning.
+These are the parameters format and meaning.
 
 *Url*: url for the Visual Studio Team Services account (https://yourname.visualstudio.com) or for your on-premises Team Foundation Server host (http(s)://yourhostname:port/tfs, default port is 8080)
 
