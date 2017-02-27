@@ -1,6 +1,6 @@
 # Getting Started
 
-**BugGuardian** is a library written in C#, targeting NetStandard 1.1, and it supports any application using .Net Framework 4.5 and above as well ass UWP apps (Windows 10) and .Net Core.
+**BugGuardian** is a library written in C#, targeting NetStandard 1.1, and it supports any application using .Net Framework 4.5 and above as well as UWP apps (Windows 10) and .Net Core.
 
 It automates the process of handling unhandled exceptions allowing to report them as Bug or Task work item to Team Project hosted on Visual Studio Team Services (*VSTS*) or Team Foundation Server 2015+ (*TFS*).
 
