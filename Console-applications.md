@@ -13,9 +13,10 @@ static void Main(string[] args)
 
 static void BugGuardianExceptionTrapper(object sender, UnhandledExceptionEventArgs e)
 {
-    using (var creator = new DBTek.BugGuardian.Creator())
+    DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("http://MY_TFS_SERVER:8080/Tfs", "MY_USERNAME", "MY_PASSWORD", "MY_PROJECT");
+    using (var manager = new DBTek.BugGuardian.BugGuardianManager())
     {                
-        creator.AddBug(e.ExceptionObject as Exception);
+        manager.AddBug(e.ExceptionObject as Exception);
     }
 }
 ```
