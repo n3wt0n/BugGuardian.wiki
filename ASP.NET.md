@@ -14,7 +14,7 @@ If you want to manually add automatic bugs interception on any Unhandled Excepti
 This approach works for both new Asp.net application (Web Forms and MVC) and legacy web applications.
 Just add this snippet to you Global.asax file and let it work. It intercepts all the Unhandled Exceptions.
 
-```
+```CSharp
 void Application_Error(Object sender, EventArgs e)
 {
     DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("https://MY_ACCOUNT.visualstudio.com", "MY_USERNAME", "MY_PASSWORD", "MY_PROJECT");
@@ -30,7 +30,7 @@ void Application_Error(Object sender, EventArgs e)
 If you don't need to manager a legacy application, you can use an Exception Filter.
 
 You need to implement a class that implement the *IExceptionFilter* interface, something like this:
-```
+```CSharp
 public class BugGuardianFilter : IExceptionFilter
 {
     public bool AllowMultiple
@@ -47,7 +47,7 @@ public class BugGuardianFilter : IExceptionFilter
 ```
 
 Then, just register it as filter in the *Application_Start* method of *Global.asax*
-```
+```CSharp
 void Application_Start(object sender, EventArgs e)
 {
     DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("http://MY_TFS_SERVER:8080/Tfs", "MY_USERNAME", "MY_PASSWORD", "MY_PROJECT");
