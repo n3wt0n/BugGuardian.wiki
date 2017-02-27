@@ -2,7 +2,7 @@
 
 If you want to add automatic bugs interception on any Unhandled Exception, you need to register a new *UnhandledExceptionEventHandler*:
 
-```
+```CSharp
 static void Main(string[] args)
 {
     AppDomain.CurrentDomain.UnhandledException += BugGuardianExceptionTrapper;
