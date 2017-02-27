@@ -2,7 +2,7 @@
 
 To configure the settings needed by the BugGuardian library, you have to assign them in the code
 
-To do it by code, you can call the static Configuration Factory and assign all the values:
+To do it, just can call the static Configuration Factory and assign all the values:
 ```
 DBTek.BugGuardian.Factories.ConfigurationFactory.SetConfiguration("http://MY_TFS_SERVER:8080/Tfs", "MY_USERNAME", "MY_PASSWORD", "MY_PROJECT");
 ```
