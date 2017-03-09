@@ -27,3 +27,5 @@ These are the parameters format and meaning.
 *Project*: the name of the Team Project in which you want to create the bugs
 
 *AvoidMultipleReport*: optional. When set to true, if the same exception is thrown multiple times it will be reported only once to VSTS/TFS and a counter will increased (in the Bug title and in its history). When set to false, if the same exception is thrown more than once it will be reported every time as a new bug. Default value is true.
+  
+*AssignToCurrentIteration*: optional. When set to true, when a new WorkItem is created it is assigned to the Current Iteration / Sprint. When set to false, no Iteration / Sprint will be assigned to the Work Item, so it will be visible only with queries. Default value is true.
