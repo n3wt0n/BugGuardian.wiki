@@ -26,4 +26,4 @@ private void BugGuardianExceptionTrapper(object sender, UnhandledExceptionEventA
 ```
 
 > #### Warning
-> Remember to check the [configuration page](configuration-settings) to have info on how to set the BugGuardian **setting > parameters via Code** (required for this kind of app).
+> Remember to check the [configuration page](configuration-settings) to have info on how to set the BugGuardian **setting parameters via Code** (required for this kind of app).
