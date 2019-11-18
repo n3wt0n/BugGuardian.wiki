@@ -38,7 +38,7 @@ You can use one or the other based on your need, but note that also the sync ver
 If you want to target an Azure DevOps Server or a Team Foundation Server 2015+ team project, you don't have to do special things.  
 If you instead are targeting an Azure DevOps hosted team project, you can:
 - enable the **Alternate Credentials** and use that username/password combination in your configuration settings, or
-- create a **Personal Access Token** as shown [here](personal access tokens) and use its value for both username and password
+- create a **Personal Access Token** as shown [here](personal-access-tokens) and use its value for both username and password
 
 BugGuardian doesn't support TFS versions before the 2015 because the REST APIs it uses are not available in the previous versions of TFS. 
 
