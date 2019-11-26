@@ -31,6 +31,8 @@ In both cases, the user must have the permission to create work items on the pro
 - the password for the user you want to use, or
 - the value of the Personal Access Token
 
+> **WARNING**: From Dec 9, 2019 onwards, Azure DevOps will not support "Alternate Credentials" anymore. Please be sure to use a "Personal Access Token" instead (more info: https://devblogs.microsoft.com/devops/azure-devops-will-no-longer-support-alternate-credentials-authentication/)
+
 **CollectionName**: 
 
 - for Azure DevOps: the name of the organization (i.e. the XXX part of https://dev.azure.com/XXX)
