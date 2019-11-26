@@ -20,18 +20,15 @@ These are the parameters format and meaning.
 
 **Username**: 
 
-- for Azure DevOps, you need to:
-  - enable the Alternate Credentials and put here the username, or
-  - create a Personal Access token and use its value here
+- for Azure DevOps, create a Personal Access token and use its value here
 - for Azure DevOps Server and TFS just use a "normal" username. 
 
-In both cases, the user must have the permission to create work items on the project you want to interact with
+> In either case, the user/PAT must have the permission to create work items on the project you want to interact with
 
 **Password**: 
-- the password for the user you want to use, or
-- the value of the Personal Access Token
 
-> **WARNING**: From Dec 9, 2019 onwards, Azure DevOps will not support "Alternate Credentials" anymore. Please be sure to use a "Personal Access Token" instead (more info: https://devblogs.microsoft.com/devops/azure-devops-will-no-longer-support-alternate-credentials-authentication/)
+- for Azure DevOps, the value of the Personal Access Token
+- for Azure DevOps Server and TFS, the password for the user you want to use
 
 **CollectionName**: 
 
